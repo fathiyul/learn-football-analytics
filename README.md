@@ -1,5 +1,6 @@
 # Python Libraries
 
+- [mplsoccer](https://mplsoccer.readthedocs.io/en/latest/)
 - [kloppy](https://github.com/PySport/kloppy)
 - [databallpy](https://github.com/Alek050/databallpy)
 
